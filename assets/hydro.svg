@@ -1,0 +1,39 @@
+<svg viewBox="0 0 520 184" width="520" height="184" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173b50" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="blade" d="M0-3Q-7-21 7-20Q2-13 5-3Z" fill="#8fc9cd" stroke="#087c85" stroke-width="1.4"/>
+    <path id="flow" d="M0 0h23m-5-4 5 4-5 4" stroke="#087c85" stroke-width="1.8"/>
+    <path id="water" d="M0 0q6 4 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0" stroke="#218f99" stroke-width="1.5"/>
+  </defs>
+  <g stroke="#8dafb6" stroke-width="1.4">
+    <path d="m36 74 42-40 38 34m-21-19 14-14 40 39m207 33 37-34 40 41m6-10 26-23 23 21"/>
+    <path d="m65 47 10-2 5 5 9-6m12-1 6 4 9-4"/>
+    <circle cx="153" cy="38" r="10"/>
+  </g>
+  <path d="M36 76h132v68H36" stroke="none" fill="#cee9ec"/>
+  <use href="#water" x="36" y="76"/><use href="#water" transform="translate(132 76) scale(.375 1)"/>
+  <path d="M49 89h24m54-1h30m-50 13h7M62 105h31m-45 19h18m16 8h32" stroke="#57a8b0" stroke-width="1.5"/>
+  <!-- Reservoir, penstock, turbine and transmission line. -->
+  <path d="M168 60h14l31 84h-45Z" fill="#fff"/>
+  <path d="M164 60h22v-6h-22ZM36 144h286m55 0h109"/>
+  <path d="M132 100h47l79 35h53v-16h-50l-78-35h-51Z" fill="#eaf7f7"/>
+  <path d="M132 87v10m5-9v8m5-8v8" stroke-width="1.2"/>
+  <use href="#flow" x="147" y="92"/>
+  <use href="#flow" transform="translate(207 103) rotate(24)"/>
+  <use href="#flow" x="268" y="127"/>
+  <path d="M297 99V78l31-16 31 16v66h-27" fill="#f9fcfc"/>
+  <path d="m289 76 39-20 39 20m-68 5h57M310 81v7m10-7v7m10-7v7m10-7v7" stroke-width="1.7"/>
+  <g transform="translate(322 121)">
+    <circle r="26" fill="#fcfefe"/>
+    <use href="#blade"/><use href="#blade" transform="rotate(60)"/><use href="#blade" transform="rotate(120)"/>
+    <use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(240)"/><use href="#blade" transform="rotate(300)"/>
+    <circle r="5" fill="#fff"/>
+  </g>
+  <path d="M351 134h46v16h-78" fill="#edf5f6" stroke="none"/>
+  <use href="#water" transform="translate(344 139) scale(.73 1)"/>
+  <path d="M344 146h35m-21 6h32" stroke="#218f99" stroke-width="1.6"/>
+  <g stroke-width="1.8">
+    <path d="M407 144q14-34 15-92l6-20 6 20q1 58 15 92m-44-78h46l-17-10m-29 10 17-10M410 49h36l-11-8m-25 8 11-8"/>
+    <path d="m419 68 18 21-24 26 34 27m-11-74-17 21 24 26-33 27M411 67v6m34-6v6m-30-23v5m26-5v5" stroke-width="1.5"/>
+    <path d="M365 76q24 2 50-21m26 0q20 16 45 14m-41 4q23 15 41 13" stroke="#087c85" stroke-width="1.4"/>
+  </g>
+</svg>

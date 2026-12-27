@@ -1,0 +1,26 @@
+<svg viewBox="0 0 520 184" width="520" height="184" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173b50" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="wheel">
+      <circle r="19" fill="#edf5f6" stroke-width="3"/>
+      <circle r="11.5" fill="#fff" stroke-width="1.7"/>
+      <circle r="3" fill="#127d86" stroke="none"/>
+      <path d="M0-10V-6m0 12v4M-8.7-5l3.5 2m10.4 6 3.5 2m-17.4 0 3.5-2M5.2-3l3.5-2" stroke-width="1.4"/>
+    </g>
+    <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2m-1 9 8-8M7 9l2-2" stroke-width="1" stroke="#85a6b0"/></pattern>
+  </defs>
+  <g stroke-width="1.4" stroke="#799ca8"><path d="M34 140h451m-434 5h34m28 0h60m87 0h35m105 0h62"/></g>
+  <!-- Vehicle, rear sensor and obstacle in side view. -->
+  <path d="M64 120q-8-2-8-8v-6l4-3 3-13c4-8 25-12 57-16l40-25q8-5 24-5h48q24 0 55 27l28 6q6 1 6 6l1 19 4 5-2 10-12 4h-13a24 24 0 0 0-48 0H142a24 24 0 0 0-48 0H82Z" fill="#fcfefe"/>
+  <path d="M134 75l31-21q6-4 18-4h13v25Zm69-25h25c18 0 30 9 48 24l-73 1Z" fill="#d2e8eb" stroke-width="1.8"/>
+  <path d="m242 52 11 22m-53 2v38m-68-35-2 14 14 19h101l7-15 18-13v-5m-129 1h171m-167 29h95m-60-23h10m54 0h9M61 94l22-4 7-8m-31 21h16m230 3h18" stroke-width="1.45"/>
+  <path d="M146 78h-14q-4 0-2-5 2-4 11-2Z" fill="#edf5f6" stroke-width="1.7"/>
+  <path d="M321 85h-19l7 8h12" stroke="#087c85" fill="#a2d4d7"/>
+  <use href="#wheel" x="118" y="120"/><use href="#wheel" x="275" y="120"/>
+  <path d="M441 41h18v99h-18Z" fill="url(#wall)"/>
+  <g stroke="#087c85">
+    <circle cx="325" cy="106" r="4" fill="#087c85" stroke="white" stroke-width="1.7"/>
+    <path d="M340 93q10 13 0 26m15-36q17 23 0 46m15-56q24 33 0 66" stroke-width="2.6"/>
+    <path d="M327 46h111m-109-3-4 3 4 3m108-6 4 3-4 3" stroke-width="1.4"/>
+    <path d="M325 40v52m64 14h50" stroke-dasharray="3 5" stroke-width="1.2"/>
+  </g>
+</svg>
